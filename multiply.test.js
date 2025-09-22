@@ -9,7 +9,9 @@ describe('Multiply Function', function() {
         expect(multiply(1, 1)).to.equal(1);
     });
 
-
+it('should return 4 when multiplying 2 and 2', function() {
+        expect(multiply(2, 2)).to.equal(4);
+    });
     
 
 });
